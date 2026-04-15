@@ -1,0 +1,19 @@
+Meeting Notes - January 2025
+
+Topic: Blockchain Implementation Strategy
+
+Attendees:
+- Alice (Developer)
+- Bob (Project Manager)
+- Carol (Security Expert)
+
+Key Decisions:
+- Implement proof-of-work with difficulty level 4
+- Use SHA-256 for hashing
+- Store blockchain data in JSON format
+- Add file validation features
+
+Action Items:
+- Test tampering detection
+- Implement search functionality
+- Add block traversal features

@@ -1,0 +1,9 @@
+This is a sample document about blockchain technology.
+
+Blockchain is a distributed ledger technology that ensures:
+1. Immutability - Once data is recorded, it cannot be altered
+2. Transparency - All participants can view the chain
+3. Security - Cryptographic hashing protects data integrity
+4. Decentralization - No single point of control
+
+This file will be added as a block in our blockchain!

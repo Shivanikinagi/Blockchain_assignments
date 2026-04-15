@@ -1,0 +1,83 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1770279268.2913716,
+    "filename": "genesis.txt",
+    "file_content": "Genesis Block - The Beginning of the Chain",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": 1472,
+    "hash": "0004424b7c96ee879f96931ee8bdf77116e89e47de1df02688b59cbbb502fc43"
+  },
+  {
+    "index": 1,
+    "timestamp": 1770282241.8806849,
+    "filename": "name.txt",
+    "file_content": "i am mansih",
+    "previous_hash": "0004424b7c96ee879f96931ee8bdf77116e89e47de1df02688b59cbbb502fc43",
+    "nonce": 2331,
+    "hash": "00079e5c3d0fafc68332916b0556cab7e419140143358a662f9d0415fea353f8"
+  },
+  {
+    "index": 2,
+    "timestamp": 1770282293.2050707,
+    "filename": "D:\\sem-6\\bt\\name_2.txt",
+    "file_content": "i \nam \ntanmay\nsatalkar",
+    "previous_hash": "00079e5c3d0fafc68332916b0556cab7e419140143358a662f9d0415fea353f8",
+    "nonce": 280,
+    "hash": "000219dcad728a1f5aa2413539bdee58cbdf3da65f6cebea9a3bb0bf63d1d8d4"
+  },
+  {
+    "index": 3,
+    "timestamp": 1773335436.5610175,
+    "filename": "sample1.txt",
+    "file_content": "This is a sample document about blockchain technology.\n\nBlockchain is a distributed ledger technology that ensures:\n1. Immutability - Once data is recorded, it cannot be altered\n2. Transparency - All participants can view the chain\n3. Security - Cryptographic hashing protects data integrity\n4. Decentralization - No single point of control\n\nThis file will be added as a block in our blockchain!\n",
+    "previous_hash": "000219dcad728a1f5aa2413539bdee58cbdf3da65f6cebea9a3bb0bf63d1d8d4",
+    "nonce": 122,
+    "hash": "000c5bc111e024a285ab0e8c69cf3d3f19be402316488901de35f75f906de152"
+  },
+  {
+    "index": 4,
+    "timestamp": 1773335437.1524231,
+    "filename": "sample2.txt",
+    "file_content": "Meeting Notes - January 2025\n\nTopic: Blockchain Implementation Strategy\n\nAttendees:\n- Alice (Developer)\n- Bob (Project Manager)\n- Carol (Security Expert)\n\nKey Decisions:\n- Implement proof-of-work with difficulty level 4\n- Use SHA-256 for hashing\n- Store blockchain data in JSON format\n- Add file validation features\n\nAction Items:\n- Test tampering detection\n- Implement search functionality\n- Add block traversal features\n",
+    "previous_hash": "000c5bc111e024a285ab0e8c69cf3d3f19be402316488901de35f75f906de152",
+    "nonce": 3996,
+    "hash": "0006a959fb456ac5245daef3f08407c8b02d254d238c83acf419acbe8d7a3029"
+  },
+  {
+    "index": 5,
+    "timestamp": 1773335437.7582524,
+    "filename": "contract.txt",
+    "file_content": "SMART CONTRACT AGREEMENT\n        \nParty A agrees to transfer 100 tokens to Party B\nupon completion of the following conditions:\n1. Delivery of goods by March 15, 2025\n2. Quality inspection passed\n3. Payment verification completed\n\nSigned digitally on the blockchain.\n",
+    "previous_hash": "0006a959fb456ac5245daef3f08407c8b02d254d238c83acf419acbe8d7a3029",
+    "nonce": 4767,
+    "hash": "000aaad5ae8b4e682252b221cdc8c01367398c8d9950891c53bab6d7ee2b0ae6"
+  },
+  {
+    "index": 6,
+    "timestamp": 1774979563.749865,
+    "filename": "sample1.txt",
+    "file_content": "This is a sample document about blockchain technology.\n\nBlockchain is a distributed ledger technology that ensures:\n1. Immutability - Once data is recorded, it cannot be altered\n2. Transparency - All participants can view the chain\n3. Security - Cryptographic hashing protects data integrity\n4. Decentralization - No single point of control\n\nThis file will be added as a block in our blockchain!\n",
+    "previous_hash": "000aaad5ae8b4e682252b221cdc8c01367398c8d9950891c53bab6d7ee2b0ae6",
+    "nonce": 5906,
+    "hash": "000f3e98ab635c421498af0b1bd2e13c370a219737c964416bdf7bec2656c62c"
+  },
+  {
+    "index": 7,
+    "timestamp": 1774979564.3966186,
+    "filename": "sample2.txt",
+    "file_content": "Meeting Notes - January 2025\n\nTopic: Blockchain Implementation Strategy\n\nAttendees:\n- Alice (Developer)\n- Bob (Project Manager)\n- Carol (Security Expert)\n\nKey Decisions:\n- Implement proof-of-work with difficulty level 4\n- Use SHA-256 for hashing\n- Store blockchain data in JSON format\n- Add file validation features\n\nAction Items:\n- Test tampering detection\n- Implement search functionality\n- Add block traversal features\n",
+    "previous_hash": "000f3e98ab635c421498af0b1bd2e13c370a219737c964416bdf7bec2656c62c",
+    "nonce": 3746,
+    "hash": "0003b7631d6c9c5c6c1c86d8dc7110564df47bcae2d97d59baf1bf260406af72"
+  },
+  {
+    "index": 8,
+    "timestamp": 1774979564.9865053,
+    "filename": "contract.txt",
+    "file_content": "SMART CONTRACT AGREEMENT\n        \nParty A agrees to transfer 100 tokens to Party B\nupon completion of the following conditions:\n1. Delivery of goods by March 15, 2025\n2. Quality inspection passed\n3. Payment verification completed\n\nSigned digitally on the blockchain.\n",
+    "previous_hash": "0003b7631d6c9c5c6c1c86d8dc7110564df47bcae2d97d59baf1bf260406af72",
+    "nonce": 6850,
+    "hash": "0005cf5044d22e8c91645209992732549083e795fa43bddb621e7a80cc3a53b9"
+  }
+]
